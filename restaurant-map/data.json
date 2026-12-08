@@ -1127,5 +1127,36 @@
    "mode": "走路",
    "tip": "走路約 5 分鐘就到"
   }
+ },
+ {
+  "id": 39,
+  "name": "Xian Niu Lau",
+  "zh": "Xian Niu Lau（中式牛肉料理）",
+  "cat": "中式",
+  "area": "平盛郡 Thạnh Mỹ Tây",
+  "addr": "Pearl Plaza 4 樓, 561A Điện Biên Phủ, Bình Thạnh, TP.HCM",
+  "lat": 10.8001,
+  "lon": 106.7186,
+  "approx": false,
+  "sig": "店名看起來是中式牛肉餐廳／火鍋（鮮牛樓？），網路上查不到菜單",
+  "menu": "待確認",
+  "price": "待確認",
+  "hours": "待確認（依 Pearl Plaza 商場時間）",
+  "phone": "",
+  "src": [
+   "https://maps.app.goo.gl/EMDJm33vgmzciTcs6"
+  ],
+  "note": "在 Pearl Plaza 商場 4 樓，同層還有 Hotpot Story、GoGi House 等餐廳；離九雲龍 Landmark 81（6）不遠",
+  "trip": {
+   "road_km": 5.7,
+   "walk_km": 4.2,
+   "walk_min": 55,
+   "car_min": 20,
+   "rush_min": 30,
+   "grabcar": "65k–80k",
+   "grabbike": "35k–45k",
+   "mode": "Grab",
+   "tip": "建議叫 GrabCar／GrabBike"
+  }
  }
 ]
