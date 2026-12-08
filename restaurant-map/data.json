@@ -816,38 +816,6 @@
   }
  },
  {
-  "id": 29,
-  "name": "CiCi International Spa",
-  "zh": "CiCi International Spa",
-  "cat": "按摩",
-  "tier": "中高價位",
-  "area": "1郡",
-  "addr": "154 Lý Tự Trọng, Bến Thành, Q.1, TP.HCM",
-  "lat": 10.7728,
-  "lon": 106.6955,
-  "approx": false,
-  "sig": "Fresha 上約 485 則評論、評分 4.9",
-  "menu": "按摩、Spa 療程",
-  "price": "中高價位，可在 Fresha 預約看價格",
-  "hours": "週末 10:00–22:00（Fresha）",
-  "phone": "",
-  "src": [
-   "https://fresha.com/a/cici-international-spa-thanh-pho-ho-chi-minh-ben-thanh-district-1-ho-chi-minh-city-154-ly-tu-trong-i4eli742"
-  ],
-  "note": "離濱城市場約 200 公尺",
-  "trip": {
-   "road_km": 1.1,
-   "walk_km": 1.1,
-   "walk_min": 15,
-   "car_min": 5,
-   "rush_min": 10,
-   "grabcar": "25k–35k",
-   "grabbike": "10k–15k",
-   "mode": "走路或 GrabBike",
-   "tip": "走路約 15 分鐘，晚上或熱天建議叫 GrabBike"
-  }
- },
- {
   "id": 30,
   "name": "Mộc Spa & Massage",
   "zh": "Mộc Spa（平價）",
