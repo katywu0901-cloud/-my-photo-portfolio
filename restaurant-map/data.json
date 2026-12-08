@@ -1034,5 +1034,36 @@
    "mode": "Grab",
    "tip": "建議叫 GrabCar／GrabBike"
   }
+ },
+ {
+  "id": 40,
+  "name": "Bếp Cuốn Sài Gòn",
+  "zh": "Bếp Cuốn 西貢春捲廚房",
+  "cat": "越式",
+  "area": "3郡 Xuân Hòa",
+  "addr": "76 Võ Văn Tần, Q.3, TP.HCM",
+  "lat": 10.7768,
+  "lon": 106.6905,
+  "approx": true,
+  "sig": "越式生春捲（gỏi cuốn）配香草和蝦醬蘸醬；越南煎餅、芒果沙拉也很受好評",
+  "menu": "各式春捲、越南煎餅（bánh xèo）、順化牛肉麵（bún bò Huế）、烤豬排飯、芒果沙拉",
+  "price": "待確認（平價越南家常菜）",
+  "hours": "10:30–21:00",
+  "phone": "+84 935 581 589",
+  "src": [
+   "https://maps.app.goo.gl/9QFws4JmzCPhJ2kM7"
+  ],
+  "note": "Trip.com 胡志明必吃餐廳榜上有名；離統一宮很近。圖釘是依門牌推估的位置",
+  "trip": {
+   "road_km": 1.9,
+   "walk_km": 1.9,
+   "walk_min": 25,
+   "car_min": 10,
+   "rush_min": 15,
+   "grabcar": "25k–35k",
+   "grabbike": "10k–15k",
+   "mode": "走路或 GrabBike",
+   "tip": "走路約 25 分鐘，晚上或熱天建議叫 GrabBike"
+  }
  }
 ]
