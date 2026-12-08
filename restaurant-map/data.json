@@ -250,37 +250,6 @@
   }
  },
  {
-  "id": 11,
-  "name": "越華海鮮店",
-  "zh": "越華海鮮店（堤岸華人區）",
-  "cat": "海鮮",
-  "area": "5郡 堤岸 Chinatown",
-  "addr": "堤岸華人區（確切地址待確認）",
-  "lat": 10.753,
-  "lon": 106.66,
-  "approx": true,
-  "sig": "海鮮",
-  "menu": "華越海鮮料理",
-  "price": "待確認",
-  "hours": "待確認",
-  "phone": "",
-  "src": [
-   "https://vt.tiktok.com/ZSsrGvpDC/"
-  ],
-  "note": "影片只寫店名與 #chinatown，地圖位置為推估",
-  "trip": {
-   "road_km": 5.7,
-   "walk_km": 6.1,
-   "walk_min": 80,
-   "car_min": 20,
-   "rush_min": 30,
-   "grabcar": "60k–80k",
-   "grabbike": "25k–35k",
-   "mode": "Grab",
-   "tip": "建議叫 GrabCar／GrabBike"
-  }
- },
- {
   "id": 12,
   "name": "Buffet Poseidon",
   "zh": "波塞冬海鮮自助餐",
