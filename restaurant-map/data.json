@@ -816,36 +816,6 @@
   }
  },
  {
-  "id": 28,
-  "name": "Temple Leaf Spa & Sauna",
-  "zh": "Temple Leaf Spa（有三溫暖）",
-  "cat": "按摩",
-  "tier": "中高價位",
-  "area": "1郡",
-  "addr": "32 Thái Văn Lung, Q.1, TP.HCM",
-  "lat": 10.78,
-  "lon": 106.7038,
-  "approx": false,
-  "sig": "有三溫暖，按完可以泡一下，常被推薦",
-  "menu": "按摩、三溫暖",
-  "price": "中高價位，請洽店家",
-  "hours": "待確認",
-  "phone": "",
-  "src": [],
-  "note": "",
-  "trip": {
-   "road_km": 0.9,
-   "walk_km": 0.7,
-   "walk_min": 10,
-   "car_min": 5,
-   "rush_min": 5,
-   "grabcar": "25k–35k",
-   "grabbike": "10k–15k",
-   "mode": "走路",
-   "tip": "走路約 10 分鐘就到"
-  }
- },
- {
   "id": 29,
   "name": "CiCi International Spa",
   "zh": "CiCi International Spa",
