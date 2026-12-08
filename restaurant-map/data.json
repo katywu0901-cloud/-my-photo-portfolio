@@ -1034,5 +1034,36 @@
    "mode": "走路或 GrabBike",
    "tip": "走路約 35 分鐘，晚上或熱天建議叫 GrabBike"
   }
+ },
+ {
+  "id": 36,
+  "name": "LSOUL",
+  "zh": "LSOUL 越南女裝品牌",
+  "cat": "購物",
+  "area": "1郡 Nguyễn Cư Trinh",
+  "addr": "257B Nguyễn Trãi, P. Nguyễn Cư Trinh, Q.1, TP.HCM",
+  "lat": 10.766,
+  "lon": 106.685,
+  "approx": true,
+  "sig": "越南本土女裝品牌，已經開到新加坡；風格偏韓系、舞台感",
+  "menu": "短版外套、低腰工裝褲、馬甲上衣等女裝",
+  "price": "待確認",
+  "hours": "待確認",
+  "phone": "",
+  "src": [
+   "https://maps.app.goo.gl/9SucRB9Zr8eg3h1g9"
+  ],
+  "note": "在 Nguyễn Trãi 服飾街（24）上，離 Hạ Spa（35）很近，可以排同一趟。圖釘是依門牌推估的位置",
+  "trip": {
+   "road_km": 2.7,
+   "walk_km": 2.5,
+   "walk_min": 35,
+   "car_min": 10,
+   "rush_min": 15,
+   "grabcar": "35k–40k",
+   "grabbike": "20k–30k",
+   "mode": "走路或 GrabBike",
+   "tip": "走路約 35 分鐘，晚上或熱天建議叫 GrabBike"
+  }
  }
 ]
