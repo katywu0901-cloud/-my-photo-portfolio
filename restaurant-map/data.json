@@ -126,37 +126,6 @@
   }
  },
  {
-  "id": 7,
-  "name": "Buffet Cửu Vân Long Premium – Vincom Thủ Đức",
-  "zh": "九雲龍 Premium 自助餐（Vincom 守德）",
-  "cat": "Buffet",
-  "area": "守德 Thủ Đức",
-  "addr": "2F, Vincom Plaza Thủ Đức, 216 Võ Văn Ngân, TP.HCM",
-  "lat": 10.8499,
-  "lon": 106.7652,
-  "approx": false,
-  "sig": "All-in-one 海鮮自助餐",
-  "menu": "海鮮、燒烤、火鍋、甜點",
-  "price": "未查到官方價格，請洽店家",
-  "hours": "待確認",
-  "phone": "",
-  "src": [
-   "https://www.facebook.com/share/r/1HPdsPkYAe/"
-  ],
-  "note": "",
-  "trip": {
-   "road_km": 13.3,
-   "walk_km": 12.7,
-   "walk_min": 170,
-   "car_min": 45,
-   "rush_min": 70,
-   "grabcar": "140k–175k",
-   "grabbike": "55k–75k",
-   "mode": "Grab（遠）",
-   "tip": "車程較遠，建議同一區的店排在同一天"
-  }
- },
- {
   "id": 8,
   "name": "OANH CUA Wholesaler",
   "zh": "Oanh 蟹肉店",
