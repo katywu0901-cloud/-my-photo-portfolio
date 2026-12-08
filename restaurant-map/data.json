@@ -63,68 +63,6 @@
   }
  },
  {
-  "id": 3,
-  "name": "Ốc Hoà Trường Sa（Hoa Seafood）",
-  "zh": "Hoa 海鮮大排檔",
-  "cat": "海鮮",
-  "area": "新山和 Tân Sơn Hòa",
-  "addr": "1432 Trường Sa, Tân Sơn Hòa, TP.HCM",
-  "lat": 10.7935,
-  "lon": 106.673,
-  "approx": true,
-  "sig": "現撈現煮大隻海鮮（螃蟹、龍蝦、螺類）",
-  "menu": "越式熱炒海鮮、螺類",
-  "price": "平價大排檔，依海鮮時價",
-  "hours": "晚上最熱鬧",
-  "phone": "",
-  "src": [
-   "https://vt.tiktok.com/ZSs64j3dq/"
-  ],
-  "note": "開業 16 年，客人多為本地人",
-  "trip": {
-   "road_km": 4.4,
-   "walk_km": 4.6,
-   "walk_min": 60,
-   "car_min": 15,
-   "rush_min": 25,
-   "grabcar": "50k–65k",
-   "grabbike": "20k–25k",
-   "mode": "Grab",
-   "tip": "建議叫 GrabCar／GrabBike"
-  }
- },
- {
-  "id": 4,
-  "name": "18/3 Nguyễn Lâm 燒烤店",
-  "zh": "第十郡人氣燒烤店",
-  "cat": "燒烤",
-  "area": "10郡 Diên Hồng",
-  "addr": "18/3 Nguyễn Lâm, Diên Hồng, TP.HCM",
-  "lat": 10.77,
-  "lon": 106.664,
-  "approx": true,
-  "sig": "燒烤（選擇不多但食材好）",
-  "menu": "越式燒烤",
-  "price": "待確認",
-  "hours": "去晚了可能沒位子",
-  "phone": "",
-  "src": [
-   "https://vt.tiktok.com/ZSs64MtrW/"
-  ],
-  "note": "影片沒有寫店名，只有地址",
-  "trip": {
-   "road_km": 5.2,
-   "walk_km": 5.3,
-   "walk_min": 70,
-   "car_min": 20,
-   "rush_min": 30,
-   "grabcar": "60k–75k",
-   "grabbike": "25k–30k",
-   "mode": "Grab",
-   "tip": "建議叫 GrabCar／GrabBike"
-  }
- },
- {
   "id": 5,
   "name": "Chài Village",
   "zh": "Chài Village 龍蝦吃到飽",
