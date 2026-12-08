@@ -1065,5 +1065,67 @@
    "mode": "走路或 GrabBike",
    "tip": "走路約 35 分鐘，晚上或熱天建議叫 GrabBike"
   }
+ },
+ {
+  "id": 37,
+  "name": "Vincom Center Đồng Khởi",
+  "zh": "Vincom Center 同起購物中心",
+  "cat": "購物",
+  "area": "1郡 Bến Nghé",
+  "addr": "72 Lê Thánh Tôn & 45A Lý Tự Trọng, Q.1, TP.HCM",
+  "lat": 10.7779,
+  "lon": 106.7016,
+  "approx": false,
+  "sig": "市中心最大的購物中心之一，國際品牌齊全，地下樓層有美食街和超市",
+  "menu": "Zara、H&M、Uniqlo 等快時尚，加上精品、化妝品、餐廳和超市",
+  "price": "依品牌而定",
+  "hours": "約 9:30–22:00",
+  "phone": "",
+  "src": [
+   "https://maps.app.goo.gl/LCHSFztobsMVvpSVA"
+  ],
+  "note": "離飯店最近的大型商場，適合下雨或太熱的時候逛",
+  "trip": {
+   "road_km": 0.7,
+   "walk_km": 0.4,
+   "walk_min": 5,
+   "car_min": 5,
+   "rush_min": 5,
+   "grabcar": "25k–35k",
+   "grabbike": "10k–15k",
+   "mode": "走路",
+   "tip": "走路約 5 分鐘就到"
+  }
+ },
+ {
+  "id": 38,
+  "name": "Saigon Centre（Takashimaya）",
+  "zh": "西貢中心購物商場（高島屋）",
+  "cat": "購物",
+  "area": "1郡 Bến Thành",
+  "addr": "65 Lê Lợi, Q.1, TP.HCM",
+  "lat": 10.7732,
+  "lon": 106.7008,
+  "approx": false,
+  "sig": "日系高島屋百貨進駐，精品、美妝、日系品牌多，地下有美食區和超市",
+  "menu": "精品、化妝品、服飾、日本超市、美食街",
+  "price": "中高價位",
+  "hours": "約 9:30–21:30",
+  "phone": "",
+  "src": [
+   "https://maps.app.goo.gl/Mgf4QdCL1Z6SHvrQA"
+  ],
+  "note": "在 Lê Lợi 大道上，往前走就是濱城市場",
+  "trip": {
+   "road_km": 0.5,
+   "walk_km": 0.3,
+   "walk_min": 5,
+   "car_min": 5,
+   "rush_min": 5,
+   "grabcar": "25k–35k",
+   "grabbike": "10k–15k",
+   "mode": "走路",
+   "tip": "走路約 5 分鐘就到"
+  }
  }
 ]
