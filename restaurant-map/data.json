@@ -1004,5 +1004,69 @@
    "mode": "走路或 GrabBike",
    "tip": "走路約 25 分鐘，晚上或熱天建議叫 GrabBike"
   }
+ },
+ {
+  "id": 41,
+  "name": "MoMo Spa Massage & Nails Premium",
+  "zh": "MoMo Spa（按摩＋美甲）",
+  "cat": "按摩",
+  "tier": "中高價位",
+  "area": "1郡 日本街旁",
+  "addr": "14A Ngô Văn Năm, Q.1, TP.HCM（近日本街）",
+  "lat": 10.7807,
+  "lon": 106.7066,
+  "approx": false,
+  "sig": "按摩、做臉、洗頭、美甲一次搞定；店裡有 2–3 位會中文和韓文的店員",
+  "menu": "按摩、做臉、越式洗頭、美甲",
+  "price": "待確認（留言可索取菜單）；消費滿 2,100k 送接送",
+  "hours": "待確認",
+  "phone": "",
+  "src": [
+   "https://www.instagram.com/reel/DeOvXqGNEUX/"
+  ],
+  "note": "Someone in Vietnam 推薦，觀光客友善",
+  "trip": {
+   "road_km": 0.9,
+   "walk_km": 0.9,
+   "walk_min": 10,
+   "car_min": 5,
+   "rush_min": 10,
+   "grabcar": "25k–35k",
+   "grabbike": "10k–15k",
+   "mode": "走路",
+   "tip": "走路約 10 分鐘就到"
+  }
+ },
+ {
+  "id": 42,
+  "name": "Hạ Spa Massage Tân Bình",
+  "zh": "Hạ Spa 夏 Spa（新平店）",
+  "cat": "按摩",
+  "tier": "中高價位",
+  "area": "新平郡 Tân Sơn Hòa",
+  "addr": "334 Nguyễn Trọng Tuyển, Tân Bình, TP.HCM",
+  "lat": 10.7975,
+  "lon": 106.6655,
+  "approx": true,
+  "sig": "跟 1 郡的 Hạ Spa（35）同一個品牌；送桑拿，按完有點心（豆花或羹湯）可選，價格和小費寫得很清楚",
+  "menu": "按摩、四手按摩、越式養生洗頭",
+  "price": "60 分鐘四手按摩 699k（約台幣 840）",
+  "hours": "10:00–22:00",
+  "phone": "",
+  "src": [
+   "https://www.instagram.com/reel/De6hzrBBoat/"
+  ],
+  "note": "離機場約 10 分鐘，適合回國前去；圖釘是依門牌推估的位置",
+  "trip": {
+   "road_km": 5.6,
+   "walk_km": 6.1,
+   "walk_min": 80,
+   "car_min": 20,
+   "rush_min": 30,
+   "grabcar": "60k–80k",
+   "grabbike": "35k–45k",
+   "mode": "Grab",
+   "tip": "建議叫 GrabCar／GrabBike；可排在去機場前"
+  }
  }
 ]
